@@ -29,3 +29,4 @@ com.example.quiz
 ## Как течёт состояние
 UI → `onEvent(QuizEvent)` → `QuizViewModel` меняет `MutableStateFlow` → UI получает новое
 `QuizUiState` через `collectAsStateWithLifecycle()` → рекомпозиция.
+# quizKotlin
